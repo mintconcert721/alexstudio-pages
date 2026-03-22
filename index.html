@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>모아오다 - 개인정보처리방침</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 24px 16px;
+            background: #fafafa;
+        }
+        h1 { font-size: 1.6em; margin-bottom: 8px; color: #1a1a1a; }
+        h2 { font-size: 1.2em; margin: 28px 0 12px; color: #2c2c2c; border-bottom: 1px solid #e0e0e0; padding-bottom: 6px; }
+        h3 { font-size: 1.05em; margin: 16px 0 8px; color: #444; }
+        p { margin: 8px 0; }
+        ul { margin: 8px 0 8px 20px; }
+        li { margin: 4px 0; }
+        .date { color: #888; font-size: 0.9em; margin-bottom: 24px; }
+        table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+        th, td { border: 1px solid #ddd; padding: 8px 12px; text-align: left; font-size: 0.95em; }
+        th { background: #f5f5f5; }
+        .contact { background: #f0f4ff; padding: 16px; border-radius: 8px; margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+<h1>개인정보처리방침</h1>
+<p class="date">시행일: 2026년 3월 1일 | 최종 수정: 2026년 3월 22일</p>
+
+<p><strong>모아오다</strong>(이하 "앱")는 이용자의 개인정보를 중요시하며, 「개인정보 보호법」 등 관련 법령을 준수합니다. 본 개인정보처리방침은 앱이 수집하는 정보, 그 사용 목적, 보호 방법에 대해 안내합니다.</p>
+
+<h2>1. 수집하는 개인정보</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>정보 유형</th>
+            <th>수집 항목</th>
+            <th>수집 목적</th>
+            <th>필수 여부</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>위치 정보</td>
+            <td>GPS 좌표 (위도/경도)</td>
+            <td>일기에 위치 기록</td>
+            <td>선택</td>
+        </tr>
+        <tr>
+            <td>기기 식별자</td>
+            <td>광고 ID (GAID)</td>
+            <td>맞춤 광고 표시 (Google AdMob)</td>
+            <td>자동</td>
+        </tr>
+        <tr>
+            <td>Google 계정</td>
+            <td>이메일 주소</td>
+            <td>Google Drive 백업/복원</td>
+            <td>선택</td>
+        </tr>
+        <tr>
+            <td>생체 인증</td>
+            <td>지문/얼굴 인증 결과 (성공/실패)</td>
+            <td>앱 잠금 해제</td>
+            <td>선택</td>
+        </tr>
+    </tbody>
+</table>
+
+<p><strong>참고:</strong> 생체 정보 자체(지문, 얼굴 데이터)는 앱이 수집하거나 저장하지 않으며, 기기의 생체 인증 시스템을 통해 인증 결과만 전달받습니다.</p>
+
+<h2>2. 개인정보의 이용 목적</h2>
+<ul>
+    <li><strong>일기 작성 보조:</strong> 위치 정보를 일기에 자동 기록하여 추억 회상을 돕습니다.</li>
+    <li><strong>광고 표시:</strong> Google AdMob을 통해 맞춤 광고를 표시합니다. 프리미엄 구매 시 광고가 제거됩니다.</li>
+    <li><strong>클라우드 백업:</strong> Google Drive의 앱 전용 폴더(appDataFolder)에 일기 데이터를 백업/복원합니다.</li>
+    <li><strong>앱 잠금:</strong> 생체 인증을 통해 앱 접근을 보호합니다.</li>
+</ul>
+
+<h2>3. 개인정보의 보관 및 저장</h2>
+<ul>
+    <li><strong>저장 위치:</strong> 모든 일기 데이터는 사용자의 기기(로컬)에 저장됩니다.</li>
+    <li><strong>백업 데이터:</strong> 사용자가 백업 기능을 사용할 경우, Google Drive의 앱 전용 폴더에 암호화 없이 저장됩니다. 해당 데이터는 사용자의 Google 계정으로만 접근 가능합니다.</li>
+    <li><strong>보관 기간:</strong> 사용자가 직접 삭제하거나 앱을 제거할 때까지 보관됩니다.</li>
+    <li><strong>서버 전송:</strong> 앱은 자체 서버를 운영하지 않으며, 일기 데이터를 개발자 서버로 전송하지 않습니다.</li>
+</ul>
+
+<h2>4. 제3자 제공 및 SDK</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>서비스</th>
+            <th>제공사</th>
+            <th>제공 정보</th>
+            <th>목적</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Google AdMob</td>
+            <td>Google LLC</td>
+            <td>광고 ID, 기기 정보</td>
+            <td>광고 표시</td>
+        </tr>
+        <tr>
+            <td>Google Drive API</td>
+            <td>Google LLC</td>
+            <td>Google 계정 (이메일)</td>
+            <td>데이터 백업/복원</td>
+        </tr>
+        <tr>
+            <td>Google Play Billing</td>
+            <td>Google LLC</td>
+            <td>구매 정보</td>
+            <td>인앱 구매 (프리미엄)</td>
+        </tr>
+    </tbody>
+</table>
+
+<p>각 서비스의 개인정보처리방침은 해당 제공사의 정책을 따릅니다:</p>
+<ul>
+    <li><a href="https://policies.google.com/privacy" target="_blank">Google 개인정보처리방침</a></li>
+    <li><a href="https://support.google.com/admob/answer/6128543" target="_blank">Google AdMob 정책</a></li>
+</ul>
+
+<h2>5. 이용자의 권리</h2>
+<ul>
+    <li><strong>위치 정보:</strong> 기기 설정에서 앱의 위치 권한을 언제든 철회할 수 있습니다.</li>
+    <li><strong>광고 개인화:</strong> 기기 설정에서 광고 ID를 재설정하거나 맞춤 광고를 거부할 수 있습니다.</li>
+    <li><strong>데이터 삭제:</strong> 앱 내에서 일기를 삭제하거나, 앱 제거 시 모든 로컬 데이터가 삭제됩니다.</li>
+    <li><strong>백업 삭제:</strong> Google Drive 앱 설정에서 앱 데이터를 삭제할 수 있습니다.</li>
+    <li><strong>Google 계정 연결 해제:</strong> Google 계정 설정에서 앱의 접근 권한을 철회할 수 있습니다.</li>
+</ul>
+
+<h2>6. 아동의 개인정보 보호</h2>
+<p>본 앱은 만 13세 미만의 아동을 대상으로 하지 않으며, 의도적으로 아동의 개인정보를 수집하지 않습니다.</p>
+
+<h2>7. 개인정보처리방침의 변경</h2>
+<p>본 방침이 변경될 경우, 앱 업데이트 또는 본 페이지를 통해 사전 고지합니다. 변경사항은 게시일로부터 효력이 발생합니다.</p>
+
+<h2>8. 연락처</h2>
+<div class="contact">
+    <p>개인정보 관련 문의사항이 있으시면 아래로 연락해 주세요.</p>
+    <ul>
+        <li><strong>앱 이름:</strong> 모아오다 (MOAOD)</li>
+        <li><strong>개발자:</strong> alexstudio</li>
+        <li><strong>이메일:</strong> nowwon.alexstudio@gmail.com</li>
+    </ul>
+</div>
+
+<hr style="margin-top: 32px; border: none; border-top: 1px solid #ddd;">
+
+<h1 style="margin-top: 32px;">Privacy Policy (English)</h1>
+<p class="date">Effective: March 1, 2026 | Last Updated: March 22, 2026</p>
+
+<p><strong>MOAOD</strong> ("the App") values your privacy and complies with applicable data protection laws. This Privacy Policy explains what information is collected, how it is used, and how it is protected.</p>
+
+<h2>1. Information We Collect</h2>
+<table>
+    <thead>
+        <tr>
+            <th>Type</th>
+            <th>Data</th>
+            <th>Purpose</th>
+            <th>Required</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Location</td>
+            <td>GPS coordinates</td>
+            <td>Record location with diary entries</td>
+            <td>Optional</td>
+        </tr>
+        <tr>
+            <td>Device Identifier</td>
+            <td>Advertising ID (GAID)</td>
+            <td>Display personalized ads (Google AdMob)</td>
+            <td>Automatic</td>
+        </tr>
+        <tr>
+            <td>Google Account</td>
+            <td>Email address</td>
+            <td>Google Drive backup/restore</td>
+            <td>Optional</td>
+        </tr>
+        <tr>
+            <td>Biometric</td>
+            <td>Authentication result only</td>
+            <td>App lock/unlock</td>
+            <td>Optional</td>
+        </tr>
+    </tbody>
+</table>
+
+<h2>2. How We Use Your Information</h2>
+<ul>
+    <li><strong>Diary assistance:</strong> Location is automatically recorded with diary entries to help recall memories.</li>
+    <li><strong>Advertising:</strong> Google AdMob displays ads. Premium users can remove ads.</li>
+    <li><strong>Cloud backup:</strong> Data is backed up to Google Drive's app-specific folder.</li>
+    <li><strong>App lock:</strong> Biometric authentication protects app access.</li>
+</ul>
+
+<h2>3. Data Storage</h2>
+<ul>
+    <li>All diary data is stored locally on your device.</li>
+    <li>Backup data is stored in your Google Drive app data folder, accessible only to your Google account.</li>
+    <li>Data is retained until you delete it or uninstall the app.</li>
+    <li>We do not operate servers and do not transmit diary data to any developer server.</li>
+</ul>
+
+<h2>4. Third-Party Services</h2>
+<table>
+    <thead>
+        <tr>
+            <th>Service</th>
+            <th>Provider</th>
+            <th>Data Shared</th>
+            <th>Purpose</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Google AdMob</td>
+            <td>Google LLC</td>
+            <td>Ad ID, device info</td>
+            <td>Advertising</td>
+        </tr>
+        <tr>
+            <td>Google Drive API</td>
+            <td>Google LLC</td>
+            <td>Google account</td>
+            <td>Backup/restore</td>
+        </tr>
+        <tr>
+            <td>Google Play Billing</td>
+            <td>Google LLC</td>
+            <td>Purchase info</td>
+            <td>In-app purchase</td>
+        </tr>
+    </tbody>
+</table>
+
+<h2>5. Your Rights</h2>
+<ul>
+    <li>Revoke location permission in device settings at any time.</li>
+    <li>Reset Advertising ID or opt out of personalized ads in device settings.</li>
+    <li>Delete diary entries within the app, or uninstall to remove all local data.</li>
+    <li>Remove app data from Google Drive settings.</li>
+    <li>Revoke app access from your Google account settings.</li>
+</ul>
+
+<h2>6. Children's Privacy</h2>
+<p>This app is not directed at children under 13 and does not intentionally collect personal information from children.</p>
+
+<h2>7. Changes to This Policy</h2>
+<p>Changes will be communicated through app updates or this page. Changes take effect from the date of publication.</p>
+
+<h2>8. Contact</h2>
+<div class="contact">
+    <p>For privacy inquiries, please contact:</p>
+    <ul>
+        <li><strong>App:</strong> MOAOD (모아오다)</li>
+        <li><strong>Developer:</strong> alexstudio</li>
+        <li><strong>Email:</strong> nowwon.alexstudio@gmail.com</li>
+    </ul>
+</div>
+
+</body>
+</html>
